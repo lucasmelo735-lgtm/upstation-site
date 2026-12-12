@@ -21,7 +21,7 @@ A prévia possui `noindex, nofollow` e faixa de ambiente de testes. Não configu
 ## UPStation Tools
 O VoltScope Web (alpha experimental) tem endereço previsto em https://lucasmelo735-lgtm.github.io/voltscope-web/ e repositório em https://github.com/lucasmelo735-lgtm/voltscope-web. A publicação Pages e a validação em hardware ainda precisam ser confirmadas.
 
-O Xbox POST Inspector (protótipo v0.2 em main, desenvolvimento experimental em develop) tem endereço previsto em https://lucasmelo735-lgtm.github.io/xbox-post-inspector/web/ quando GitHub Pages for ativado na raiz da branch main. Código e documentação: https://github.com/lucasmelo735-lgtm/xbox-post-inspector. A comunicação física ainda depende de validação.
+O Xbox POST Inspector (beta experimental) é publicado na raiz https://lucasmelo735-lgtm.github.io/xbox-post-inspector/ pelo workflow de GitHub Pages, a partir da branch develop. Código e documentação: https://github.com/lucasmelo735-lgtm/xbox-post-inspector. A comunicação física ainda depende de validação.
 
 ## Pendências antes do lançamento
 Revisar contatos, avaliações do Google (atualização manual), publicação e validação do VoltScope Web, links e testes em dispositivos reais. Remover a faixa de prévia e `noindex` somente na versão de produção. O WhatsApp recebe uma mensagem preparada no navegador; o usuário decide enviá-la.
