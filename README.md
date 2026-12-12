@@ -18,8 +18,11 @@ Em Settings → Pages → Build and deployment, selecione Deploy from a branch, 
 
 A prévia possui `noindex, nofollow` e faixa de ambiente de testes. Não configure domínio personalizado nesta fase. Não substitua o site atual nem a rota `/xboxspi/`. A hospedagem comercial definitiva será realizada no domínio da loja, fora do GitHub Pages.
 
+## UPStation Tools
+O VoltScope Web (alpha experimental) tem endereço previsto em https://lucasmelo735-lgtm.github.io/voltscope-web/ e repositório em https://github.com/lucasmelo735-lgtm/voltscope-web. A publicação Pages e a validação em hardware ainda precisam ser confirmadas.
+
 ## Pendências antes do lançamento
-Revisar contatos, avaliações do Google (atualização manual), endereço do VoltScope, links e testes em dispositivos reais. Remover a faixa de prévia e `noindex` somente na versão de produção. O WhatsApp recebe uma mensagem preparada no navegador; o usuário decide enviá-la.
+Revisar contatos, avaliações do Google (atualização manual), publicação e validação do VoltScope Web, links e testes em dispositivos reais. Remover a faixa de prévia e `noindex` somente na versão de produção. O WhatsApp recebe uma mensagem preparada no navegador; o usuário decide enviá-la.
 
 ## Imagens
 A capa é uma composição editada aprovada pelo proprietário. Os demais registros de reparo foram fornecidos pela assistência. Não foram incluídos os arquivos originais completos nem dados internos de clientes.
