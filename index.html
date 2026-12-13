@@ -39,11 +39,10 @@ section{padding:72px 0;border-bottom:1px solid var(--line)}.section-head{display
 @media(max-width:680px){.tools .tools-brand{gap:12px}.tools-brand-logo{width:86px;height:70px}.tools .tool-top{grid-template-columns:50px minmax(0,1fr) auto;gap:8px;margin-bottom:14px;min-height:48px}.tool-logo{width:50px;height:48px}}
 
 /* V4: category pictograms, optional sound and desktop view switch */
-.brand-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.brand-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .brand{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-width:0;min-height:80px;text-align:center;padding:10px 5px;transition:background .15s,border-color .15s}
 .brand .cat-icon{display:block;width:30px;height:30px;flex:none;fill:currentColor;color:#d4d8df}
 .brand[aria-pressed=true] .cat-icon{color:#ff6971}
-.brand:last-child{grid-column:span 2}
 .brand:hover{border-color:#777c85}
 .step-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .step-row .step{margin:0}
@@ -74,7 +73,6 @@ html[data-view="desktop"] .view-switch{display:inline-block}
 <symbol id="cat-notebook" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="m4 16-2 4h20l-2-4M9 20h6"/></g></symbol>
 <symbol id="cat-pc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="12" rx="1.5"/><path d="M9 16v4m-4 0h8"/><rect x="18" y="4" width="4" height="16" rx="1"/><path d="M20 7h.01M20 10h.01"/></g></symbol>
 <symbol id="cat-gamepad" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10c2.7 0 3.6 2.2 4.3 5.4l.8 3.3c.6 2.5-1.4 4-3 2.5l-3.7-3.6H8.6l-3.7 3.6c-1.6 1.5-3.6 0-3-2.5l.8-3.3C3.4 9.2 4.3 7 7 7Z"/><path d="M7 9.5v5m-2.5-2.5h5M17 10h.01M19 12h.01M17 14h.01M15 12h.01"/></g></symbol>
-<symbol id="cat-audio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2"/><circle cx="12" cy="7" r="1.5"/><circle cx="12" cy="15" r="3.5"/><circle cx="12" cy="15" r="1"/></g></symbol>
 <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3Zm13-1c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/></symbol>
 </defs></svg>
 <a class="skip" href="#inicio">Ir para o conteúdo</a>
@@ -83,7 +81,7 @@ html[data-view="desktop"] .view-switch{display:inline-block}
 <main id="inicio">
 <div class="hero"><div class="wrap"><div class="hero-copy"><div class="eyebrow">Assistência técnica especializada · Rio de Janeiro</div><h1>Seu equipamento.<br>Nossa <span>especialidade.</span></h1><p>Diagnóstico eletrônico, reparo de placas e manutenção de videogames, notebooks e controles. Tecnologia e precisão em cada etapa do serviço.</p><div class="actions"><a class="btn primary" href="#simulador">Consultar meu reparo ↗</a><a class="btn secondary" href="#laboratorio">Conhecer o laboratório</a></div><a class="hero-rating" href="#avaliacoes" aria-label="5 de 5 estrelas, 602 avaliações no Google"><svg class="ico fill" aria-hidden="true"><use href="#i-google"/></svg><span class="stars" aria-hidden="true">★★★★★</span><strong>5,0</strong><span>602 avaliações no Google</span></a></div></div><div class="hero-caption">Laboratório UPStation · imagem editada</div></div>
 <div class="strip"><div class="wrap"><div class="strip-item"><span class="num">01</span><div><strong>Diagnóstico eletrônico</strong><small>Investigação de falhas em placa</small></div></div><div class="strip-item"><span class="num">02</span><div><strong>Microssoldagem e BGA</strong><small>Reparos em nível de componente</small></div></div><div class="strip-item"><span class="num">03</span><div><strong>Ferramentas próprias</strong><small>Tecnologia aplicada à bancada</small></div></div></div></div>
-<section id="simulador"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Consulta inicial</div><h2>O que aconteceu com<br>seu equipamento?</h2></div><p>Selecione o modelo e o sintoma. Sua solicitação será preparada automaticamente para você enviar pelo WhatsApp.</p></div><div class="sim"><div class="sim-input"><div class="step-row"><span class="step">01 / ESCOLHA A CATEGORIA</span><button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg><span id="sound-label">Som dos cliques: desligado</span></button></div><div class="brand-grid" id="brands"></div><span class="step">02 / INFORME O MODELO E O SINTOMA</span><div class="fields"><div><label for="model">Modelo</label><select id="model"></select></div><div><label for="fault">Sintoma apresentado</label><select id="fault"></select></div></div><div class="extra"><label for="details">Descreva o problema <small>(opcional)</small></label><textarea id="details" maxlength="700" placeholder="Ex.: desliga depois de alguns minutos de jogo..."></textarea></div></div><div class="sim-result" aria-live="polite"><div class="tag">03 / Seu pré-atendimento</div><h3 id="result-title">PlayStation · PS5 FAT</h3><div class="symptom" id="result-fault"></div><p id="result-info"></p><a class="btn whatsapp" id="send-wa" href="https://wa.me/5521964171147" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> Enviar pelo WhatsApp ↗</a><button class="mini-link" type="button" id="copy">Copiar solicitação</button><p class="note" id="status">Nenhuma mensagem será enviada automaticamente. O diagnóstico e o orçamento dependem da avaliação técnica.</p></div></div></div></section>
+<section id="simulador"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Consulta inicial</div><h2>O que aconteceu com<br>seu equipamento?</h2></div><p>Selecione o modelo e o sintoma. Sua solicitação será preparada automaticamente para você enviar pelo WhatsApp.</p></div><div class="sim"><div class="sim-input"><div class="step-row"><span class="step">01 / ESCOLHA A CATEGORIA</span><button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg><span id="sound-label">Sons de navegação: desligado</span></button></div><div class="brand-grid" id="brands"></div><span class="step">02 / INFORME O MODELO E O SINTOMA</span><div class="fields"><div><label for="model">Modelo</label><select id="model"></select></div><div><label for="fault">Sintoma apresentado</label><select id="fault"></select></div></div><div class="extra"><label for="details">Descreva o problema <small>(opcional)</small></label><textarea id="details" maxlength="700" placeholder="Ex.: desliga depois de alguns minutos de jogo..."></textarea></div></div><div class="sim-result" aria-live="polite"><div class="tag">03 / Seu pré-atendimento</div><h3 id="result-title">PlayStation · PS5 FAT</h3><div class="symptom" id="result-fault"></div><p id="result-info"></p><a class="btn whatsapp" id="send-wa" href="https://wa.me/5521964171147" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> Enviar pelo WhatsApp ↗</a><button class="mini-link" type="button" id="copy">Copiar solicitação</button><p class="note" id="status">Nenhuma mensagem será enviada automaticamente. O diagnóstico e o orçamento dependem da avaliação técnica.</p></div></div></div></section>
 <section id="servicos"><div class="wrap"><div class="section-head"><div><div class="eyebrow">O que fazemos</div><h2>Mais do que trocar peças.</h2></div><p>Atuação desde a manutenção preventiva até a investigação de falhas complexas nas placas eletrônicas.</p></div><div class="cards">
 <article class="card photo-card"><img src="assets/bga-servico.webp" alt="Circuitos integrados removidos e esferas BGA sobre placa eletrônica" loading="lazy" style="object-position:center 56%"><div class="body"><div class="tag">01 / Eletrônica</div><h3>Reparo de placas e BGA</h3><p>Diagnóstico em nível de componente, microssoldagem e intervenções em circuitos integrados, conforme a necessidade do equipamento.</p></div></article>
 <article class="card photo-card"><img src="assets/hdmi.webp" alt="Conector e trilhas de uma placa eletrônica durante análise" loading="lazy" style="object-position:center 42%"><div class="body"><div class="tag">02 / Conectividade</div><h3>HDMI e conectores</h3><p>Análise de falhas de imagem, alimentação e comunicação, incluindo conectores e seus circuitos associados.</p></div></article>
@@ -115,13 +113,11 @@ const data={
 "Nintendo":{icon:"cat-nintendoswitch",models:["Switch V1/V2","Switch OLED","Switch Lite","3DS / 2DS","Wii","Wii U","Nintendo DS","Outro"]},
 "Controles":{icon:"cat-gamepad",models:["DualSense","DualShock 4","DualShock 3","Controle Xbox","Joy-Con","Switch Pro Controller","Outro"]},
 "Notebooks":{icon:"cat-notebook",models:["Dell","Lenovo","HP","Asus","Samsung","Avell","Apple MacBook","Outro"]},
-"Computadores":{icon:"cat-pc",models:["Desktop","PC gamer","Outro"]},
-"Áudio / Som":{icon:"cat-audio",models:["Headset / fone de ouvido","Caixa de som","Soundbar","Amplificador / receiver","Outro equipamento de áudio"]}
+"Computadores":{icon:"cat-pc",models:["Desktop","PC gamer","Outro"]}
 };
 const common=["Não liga","Liga e desliga","Liga, mas não apresenta imagem","Superaquecimento","Travamentos durante o uso","Problema no HDMI / USB","Limpeza e revisão preventiva","Outro defeito"];
 const ctrl=["Não liga","Não carrega","Drift nos analógicos","Falha nos botões","Falha de conexão","Limpeza e revisão preventiva","Outro defeito"];
 const infos={"Liga, mas não apresenta imagem":"O sintoma pode ter diferentes origens, desde o circuito de vídeo até falhas de inicialização. A causa será investigada em bancada.","Limpeza e revisão preventiva":"Serviço de manutenção do sistema de arrefecimento e limpeza interna, conforme o modelo.","Drift nos analógicos":"A avaliação verificará o desgaste e o funcionamento dos analógicos para identificar a intervenção adequada.","Problema no HDMI / USB":"A avaliação verifica o conector e os circuitos eletrônicos relacionados para determinar a origem da falha."};
-const audioFaults=["Não liga","Não carrega","Sem som","Som distorcido ou falhando","Falha de conexão","Falha nos botões","Outro defeito"];
 const svgNS="http://www.w3.org/2000/svg";
 let soundOn=false,soundContext=null;
 const AudioEngine=window.AudioContext||window.webkitAudioContext;
@@ -137,8 +133,8 @@ function feedback(){
 const WA="https://wa.me/5521964171147", note="Nenhuma mensagem será enviada automaticamente. O diagnóstico e o orçamento dependem da avaliação técnica.";
 let brand="PlayStation";const el=id=>document.getElementById(id);const addOptions=(node,values)=>node.replaceChildren(...values.map(value=>new Option(value,value)));
 function message(){const details=el("details").value.trim();return "Olá! Gostaria de solicitar uma avaliação na UPStation Games.\n\nCategoria: "+brand+"\nModelo: "+el("model").value+"\nSintoma: "+el("fault").value+(details?"\nDetalhes: "+details:"")}
-function refresh(){el("result-title").textContent=brand+" · "+el("model").value;el("result-fault").textContent=el("fault").value;el("result-info").textContent=(brand==="Áudio / Som"?"Fale com nossa equipe para consultar a viabilidade de avaliação e reparo deste equipamento.":infos[el("fault").value])||"A origem do defeito será investigada por meio de avaliação técnica. O sintoma não determina sozinho a causa nem o valor do reparo.";el("send-wa").href=WA+"?text="+encodeURIComponent(message());el("status").textContent=note}
-function choose(key){brand=key;document.querySelectorAll(".brand").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.brand===key)));addOptions(el("model"),data[key].models);addOptions(el("fault"),key==="Controles"?ctrl:key==="Áudio / Som"?audioFaults:common);refresh()}
+function refresh(){el("result-title").textContent=brand+" · "+el("model").value;el("result-fault").textContent=el("fault").value;el("result-info").textContent=infos[el("fault").value]||"A origem do defeito será investigada por meio de avaliação técnica. O sintoma não determina sozinho a causa nem o valor do reparo.";el("send-wa").href=WA+"?text="+encodeURIComponent(message());el("status").textContent=note}
+function choose(key){brand=key;document.querySelectorAll(".brand").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.brand===key)));addOptions(el("model"),data[key].models);addOptions(el("fault"),key==="Controles"?ctrl:common);refresh()}
 Object.entries(data).forEach(([key,entry])=>{
  const b=document.createElement("button");b.className="brand";b.type="button";b.dataset.brand=key;b.setAttribute("aria-pressed","false");
  const svg=document.createElementNS(svgNS,"svg");svg.setAttribute("class","cat-icon");svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("aria-hidden","true");svg.setAttribute("focusable","false");
@@ -149,10 +145,16 @@ Object.entries(data).forEach(([key,entry])=>{
 choose(brand);
 const soundButton=el("sound-toggle");
 if(!AudioEngine)soundButton.disabled=true;
-soundButton.addEventListener("click",()=>{soundOn=!soundOn;soundButton.setAttribute("aria-pressed",String(soundOn));el("sound-label").textContent=soundOn?"Som dos cliques: ligado":"Som dos cliques: desligado";if(soundOn)feedback()});
+soundButton.addEventListener("click",()=>{soundOn=!soundOn;soundButton.setAttribute("aria-pressed",String(soundOn));el("sound-label").textContent=soundOn?"Sons de navegação: ligado":"Sons de navegação: desligado";if(soundOn)feedback()});
 el("model").addEventListener("change",()=>{refresh();feedback()});
 el("fault").addEventListener("change",()=>{refresh();feedback()});
 el("details").addEventListener("input",refresh);
+// Optional short feedback for navigation and action buttons; category and sound controls handle their own feedback.
+document.addEventListener("click",event=>{
+ const control=event.target.closest?.("a[href],button");
+ if(!control||control.disabled||control.id==="sound-toggle"||control.classList.contains("brand"))return;
+ feedback();
+});
 const viewSwitch=el("view-switch"),viewUrl=new URL(location.href);
 if(document.documentElement.dataset.view==="desktop"){viewUrl.searchParams.delete("view");viewSwitch.textContent="Visualizar versão mobile"}else{viewUrl.searchParams.set("view","desktop");viewSwitch.textContent="Visualizar versão desktop"}
 viewUrl.hash="";viewSwitch.href=viewUrl.href;
